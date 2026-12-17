@@ -1,0 +1,18 @@
+# MATLAB / Simulink
+*.asv
+*.m~
+*.mat
+*.slxc
+*.autosave
+slprj/
+*_grt_rtw/
+*_ert_rtw/
+codegen/
+# Generated figures from the script
+matlab/*.pdf
+matlab/*.png
+# Course models (not redistributed)
+models/*.slx
+# OS
+.DS_Store
+Thumbs.db
