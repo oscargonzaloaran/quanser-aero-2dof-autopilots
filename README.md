@@ -27,7 +27,7 @@ What makes this plant hard to control:
 - **Pitch is lightly damped** ($\xi = 0.12$), and **yaw is a pure integrator**.
 - Closing one loop multiplies the gain the other loop sees by **≈3.3**.
 
-**Specifications:** $e_{ss} \le 2^\circ$, $t_p \le 2$ s, $PO \le 7.5\%$, $|V_p|,|V_y| \le 24$ V.
+**Specifications:** $e_{ss} \le 2^\circ$, $t_p \le 2$ s, $PO \le 7.5$ %, $|V_p|,|V_y| \le 24$ V.
 **References:** square waves, ±10° in pitch and ±45° in yaw.
 
 ## What we did
